@@ -1,0 +1,80 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# Virtual Environments
+# ==============================
+venv/
+.venv/
+env/
+ENV/
+myenv/
+
+# ==============================
+# Environment Variables
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Data Science - Temporary Files
+# ==============================
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Model Files and Checkpoints
+# ==============================
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# ==============================
+# Dataset Files
+# ==============================
+# Uncomment only if you want to ignore all CSV files
+# *.csv
+
+# ==============================
+# IDE
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Testing and Coverage
+# ==============================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# Build Files
+# ==============================
+build/
+dist/
+*.egg-info/
+
+# ==============================
+# ML Experiment Tracking
+# ==============================
+mlruns/
+wandb/
+.lightning/
